@@ -1,0 +1,57 @@
+name: Test and build Windows app
+
+on:
+  push:
+    tags: ["v*"]          # a tag like v0.1.0 builds AND publishes a release
+  workflow_dispatch:       # "Run workflow" button: builds a downloadable test copy only
+
+permissions:
+  contents: write          # needed to attach files to a release
+
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install PyInstaller
+        run: pip install pyinstaller==6.10.0
+
+      - name: Run tests
+        run: python -m unittest discover tests -v
+
+      - name: Build the app (no console window)
+        run: pyinstaller --onefile --noconsole --icon assets/icon.ico --name TMOBSSwitcher app.py
+
+      - name: Build a debug copy (shows a console window, for troubleshooting)
+        run: pyinstaller --onefile --console --icon assets/icon.ico --name TMOBSSwitcher-debug app.py
+
+      - name: Build the TM window inspector (diagnostics)
+        run: pyinstaller --onefile --console --name tm_window_inspect tools/tm_window_inspect.py
+
+      - name: Keep a copy of the build (Actions tab > this run > Artifacts)
+        uses: actions/upload-artifact@v6
+        with:
+          name: TMOBSSwitcher
+          path: |
+            dist/TMOBSSwitcher.exe
+            dist/TMOBSSwitcher-debug.exe
+            dist/tm_window_inspect.exe
+
+      - name: Attach files to the release (tags only)
+        if: startsWith(github.ref, 'refs/tags/')
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          FILES="dist/TMOBSSwitcher.exe dist/tm_window_inspect.exe"
+          if gh release view "$GITHUB_REF_NAME" > /dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" $FILES --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" $FILES --title "$GITHUB_REF_NAME" --generate-notes
+          fi
