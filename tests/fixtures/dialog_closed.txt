@@ -1,0 +1,841 @@
+====================================================================================================
+WINDOW 'Pit Display 2'  (hidden)  class=wxWindowNR  pid=37028  exe=TM.exe
+  13 child controls
+  h id=-30863 class=wxWindowNR                   text='panel'
+    h id=-30862 class=Button                       text='Pit Display' [groupbox]
+    h id=-30861 class=Button                       text='None' [autoradio, checked=0]
+    h id=-30860 class=Button                       text='Rankings' [autoradio, checked=1]
+    h id=-30859 class=Button                       text='Logo' [autoradio, checked=0]
+    h id=-30858 class=Button                       text='Alliance Selection' [autoradio, checked=0]
+    h id=-30857 class=Button                       text='Elim Bracket' [autoradio, checked=0]
+    h id=-30856 class=Button                       text='Skills Rankings' [autoradio, checked=0]
+    h id=-30855 class=Button                       text='Schedule' [autoradio, checked=0]
+    h id=-30854 class=Button                       text='Inspection' [autoradio, checked=0]
+    h id=-30853 class=Button                       text='Upcoming Matches' [autoradio, checked=0]
+    h id=-30852 class=Button                       text='' [autoradio, checked=0]
+    h id=-30851 class=Button                       text='Display Options' [groupbox]
+====================================================================================================
+WINDOW 'Pit Display'  (hidden)  class=wxWindowNR  pid=37028  exe=TM.exe
+  13 child controls
+  h id=-30876 class=wxWindowNR                   text='panel'
+    h id=-30875 class=Button                       text='Pit Display' [groupbox]
+    h id=-30874 class=Button                       text='None' [autoradio, checked=0]
+    h id=-30873 class=Button                       text='Rankings' [autoradio, checked=1]
+    h id=-30872 class=Button                       text='Logo' [autoradio, checked=0]
+    h id=-30871 class=Button                       text='Alliance Selection' [autoradio, checked=0]
+    h id=-30870 class=Button                       text='Elim Bracket' [autoradio, checked=0]
+    h id=-30869 class=Button                       text='Skills Rankings' [autoradio, checked=0]
+    h id=-30868 class=Button                       text='Schedule' [autoradio, checked=0]
+    h id=-30867 class=Button                       text='Inspection' [autoradio, checked=0]
+    h id=-30866 class=Button                       text='Upcoming Matches' [autoradio, checked=0]
+    h id=-30865 class=Button                       text='' [autoradio, checked=0]
+    h id=-30864 class=Button                       text='Display Options' [groupbox]
+====================================================================================================
+WINDOW 'Skills Field Set #2'  (hidden)  class=wxWindowNR  pid=37028  exe=TM.exe
+  47 child controls
+  h id=-31804 class=wxWindowNR                   text=''
+    h id=-31803 class=Button                       text='Match On Field' [groupbox]
+    h id=-31802 class=Static                       text=''
+    h id=-31801 class=Button                       text='Queue Next Match' [push]
+    h id=-31800 class=Button                       text='Saved Match' [groupbox]
+    h id=-31799 class=Static                       text=''
+    h id=-31798 class=Button                       text='Autonomous Bonus' [groupbox]
+    h id=-31797 class=Button                       text='None' [autoradio, checked=1]
+    h id=-31796 class=Button                       text='Tie' [autoradio, checked=0]
+    h id=-31795 class=Button                       text='Red' [autoradio, checked=0]
+    h id=-31794 class=Button                       text='Blue' [autoradio, checked=0]
+    h id=-31793 class=Button                       text='' [autoradio, checked=0]
+    h id=-31792 class=Button                       text='Sound Effects' [groupbox]
+    h id=-31791 class=Button                       text='Play Sounds' [checkbox, checked=0]
+    h id=-31790 class=Button                       text='Match Timer' [groupbox]
+    h id=-31789 class=Static                       text=''
+    h id=-31788 class=Static                       text=''
+    h id=-31787 class=Button                       text='Start Match' [push]
+    h id=-31786 class=Button                       text='End Early' [push]
+    h id=-31785 class=Button                       text='Reset Timer' [push]
+    h id=-31784 class=Button                       text='Field' [groupbox]
+    h id=-31783 class=ComboBox                     text='' [items=['SC Field #2'], selected=-1]
+    h id=-31782 class=Static                       text=''
+    h id=-31781 class=Button                       text='Skills Match Length' [groupbox]
+    h id=-31780 class=Button                       text='Set Timer' [push]
+    h id=-31779 class=Button                       text='Audience Display' [groupbox]
+    h id=-31778 class=Button                       text='Display Options' [groupbox]
+    h id=-31777 class=ComboBox                     text='' [items=[], selected=-1]
+    h id=-31776 class=Button                       text='Show Results Automatically' [checkbox, checked=0]
+    h id=-31775 class=Button                       text='Field Control Status' [groupbox]
+      h id=-31774 class=Static                       text=''
+      h id=-31773 class=Static                       text=''
+      h id=-31772 class=Static                       text=''
+      h id=-31771 class=Static                       text=''
+    h id=-31770 class=Static                       text=''
+    h id=-31769 class=Button                       text='None' [radio, checked=1]
+    h id=-31768 class=Button                       text='Logo' [radio, checked=0]
+    h id=-31767 class=Button                       text='Up Next' [radio, checked=0]
+    h id=-31766 class=Button                       text='In-Match' [radio, checked=0]
+    h id=-31765 class=Button                       text='Saved Match Results' [radio, checked=0]
+    h id=-31764 class=Button                       text='Schedule' [radio, checked=0]
+    h id=-31763 class=Button                       text='Rankings' [radio, checked=0]
+    h id=-31762 class=Button                       text='Skills Rankings' [radio, checked=0]
+    h id=-31761 class=Button                       text='Alliance Selection' [radio, checked=0]
+    h id=-31760 class=Button                       text='Elim Bracket' [radio, checked=0]
+    h id=-31759 class=Button                       text='Award Slides' [radio, checked=0]
+    h id=-31758 class=Button                       text='Inspection' [radio, checked=0]
+====================================================================================================
+WINDOW 'Skills Field Set #1'  (hidden)  class=wxWindowNR  pid=37028  exe=TM.exe
+  47 child controls
+  h id=-31851 class=wxWindowNR                   text=''
+    h id=-31850 class=Button                       text='Match On Field' [groupbox]
+    h id=-31849 class=Static                       text=''
+    h id=-31848 class=Button                       text='Queue Next Match' [push]
+    h id=-31847 class=Button                       text='Saved Match' [groupbox]
+    h id=-31846 class=Static                       text=''
+    h id=-31845 class=Button                       text='Autonomous Bonus' [groupbox]
+    h id=-31844 class=Button                       text='None' [autoradio, checked=1]
+    h id=-31843 class=Button                       text='Tie' [autoradio, checked=0]
+    h id=-31842 class=Button                       text='Red' [autoradio, checked=0]
+    h id=-31841 class=Button                       text='Blue' [autoradio, checked=0]
+    h id=-31840 class=Button                       text='' [autoradio, checked=0]
+    h id=-31839 class=Button                       text='Sound Effects' [groupbox]
+    h id=-31838 class=Button                       text='Play Sounds' [checkbox, checked=0]
+    h id=-31837 class=Button                       text='Match Timer' [groupbox]
+    h id=-31836 class=Static                       text=''
+    h id=-31835 class=Static                       text=''
+    h id=-31834 class=Button                       text='Start Match' [push]
+    h id=-31833 class=Button                       text='End Early' [push]
+    h id=-31832 class=Button                       text='Reset Timer' [push]
+    h id=-31831 class=Button                       text='Field' [groupbox]
+    h id=-31830 class=ComboBox                     text='' [items=['SC Field #1'], selected=-1]
+    h id=-31829 class=Static                       text=''
+    h id=-31828 class=Button                       text='Skills Match Length' [groupbox]
+    h id=-31827 class=Button                       text='Set Timer' [push]
+    h id=-31826 class=Button                       text='Audience Display' [groupbox]
+    h id=-31825 class=Button                       text='Display Options' [groupbox]
+    h id=-31824 class=ComboBox                     text='' [items=[], selected=-1]
+    h id=-31823 class=Button                       text='Show Results Automatically' [checkbox, checked=0]
+    h id=-31822 class=Button                       text='Field Control Status' [groupbox]
+      h id=-31821 class=Static                       text=''
+      h id=-31820 class=Static                       text=''
+      h id=-31819 class=Static                       text=''
+      h id=-31818 class=Static                       text=''
+    h id=-31817 class=Static                       text=''
+    h id=-31816 class=Button                       text='None' [radio, checked=1]
+    h id=-31815 class=Button                       text='Logo' [radio, checked=0]
+    h id=-31814 class=Button                       text='Up Next' [radio, checked=0]
+    h id=-31813 class=Button                       text='In-Match' [radio, checked=0]
+    h id=-31812 class=Button                       text='Saved Match Results' [radio, checked=0]
+    h id=-31811 class=Button                       text='Schedule' [radio, checked=0]
+    h id=-31810 class=Button                       text='Rankings' [radio, checked=0]
+    h id=-31809 class=Button                       text='Skills Rankings' [radio, checked=0]
+    h id=-31808 class=Button                       text='Alliance Selection' [radio, checked=0]
+    h id=-31807 class=Button                       text='Elim Bracket' [radio, checked=0]
+    h id=-31806 class=Button                       text='Award Slides' [radio, checked=0]
+    h id=-31805 class=Button                       text='Inspection' [radio, checked=0]
+====================================================================================================
+WINDOW 'Match Field Set #2'  (hidden)  class=wxWindowNR  pid=37028  exe=TM.exe
+  47 child controls
+  h id=-31898 class=wxWindowNR                   text=''
+    h id=-31897 class=Button                       text='Match On Field' [groupbox]
+    h id=-31896 class=Static                       text=''
+    h id=-31895 class=Button                       text='Queue Next Match' [push]
+    h id=-31894 class=Button                       text='Saved Match' [groupbox]
+    h id=-31893 class=Static                       text=''
+    h id=-31892 class=Button                       text='Autonomous Bonus' [groupbox]
+    h id=-31891 class=Button                       text='None' [autoradio, checked=1]
+    h id=-31890 class=Button                       text='Tie' [autoradio, checked=0]
+    h id=-31889 class=Button                       text='Red' [autoradio, checked=0]
+    h id=-31888 class=Button                       text='Blue' [autoradio, checked=0]
+    h id=-31887 class=Button                       text='' [autoradio, checked=0]
+    h id=-31886 class=Button                       text='Sound Effects' [groupbox]
+    h id=-31885 class=Button                       text='Play Sounds' [checkbox, checked=0]
+    h id=-31884 class=Button                       text='Match Timer' [groupbox]
+    h id=-31883 class=Static                       text=''
+    h id=-31882 class=Static                       text=''
+    h id=-31881 class=Button                       text='Start Match' [push]
+    h id=-31880 class=Button                       text='End Early' [push]
+    h id=-31879 class=Button                       text='Reset Timer' [push]
+    h id=-31878 class=Button                       text='Field' [groupbox]
+    h id=-31877 class=ComboBox                     text='' [items=['Field C', 'Field D'], selected=-1]
+    h id=-31876 class=Static                       text=''
+    h id=-31875 class=Button                       text='Time-out' [groupbox]
+    h id=-31874 class=Button                       text='Set Timer' [push]
+    h id=-31873 class=Button                       text='Audience Display' [groupbox]
+    h id=-31872 class=Button                       text='Display Options' [groupbox]
+    h id=-31871 class=ComboBox                     text='' [items=[], selected=-1]
+    h id=-31870 class=Button                       text='Show Results Automatically' [checkbox, checked=0]
+    h id=-31869 class=Button                       text='Field Control Status' [groupbox]
+      h id=-31868 class=Static                       text=''
+      h id=-31867 class=Static                       text=''
+      h id=-31866 class=Static                       text=''
+      h id=-31865 class=Static                       text=''
+    h id=-31864 class=Static                       text=''
+    h id=-31863 class=Button                       text='None' [radio, checked=1]
+    h id=-31862 class=Button                       text='Logo' [radio, checked=0]
+    h id=-31861 class=Button                       text='Up Next' [radio, checked=0]
+    h id=-31860 class=Button                       text='In-Match' [radio, checked=0]
+    h id=-31859 class=Button                       text='Saved Match Results' [radio, checked=0]
+    h id=-31858 class=Button                       text='Schedule' [radio, checked=0]
+    h id=-31857 class=Button                       text='Rankings' [radio, checked=0]
+    h id=-31856 class=Button                       text='Skills Rankings' [radio, checked=0]
+    h id=-31855 class=Button                       text='Alliance Selection' [radio, checked=0]
+    h id=-31854 class=Button                       text='Elim Bracket' [radio, checked=0]
+    h id=-31853 class=Button                       text='Award Slides' [radio, checked=0]
+    h id=-31852 class=Button                       text='Inspection' [radio, checked=0]
+====================================================================================================
+WINDOW 'VEX Tournament Manager (Division 1)'  (VISIBLE)  class=wxWindowNR  pid=37028  exe=TM.exe
+  652 child controls
+  h id=-31945 class=wxWindowNR                   text=''
+    h id=-31944 class=Button                       text='Match On Field' [groupbox]
+    h id=-31943 class=Static                       text='P0'
+    h id=-31942 class=Button                       text='Queue Next Match' [push]
+    h id=-31941 class=Button                       text='Saved Match' [groupbox]
+    h id=-31940 class=Static                       text=''
+    h id=-31939 class=Button                       text='Autonomous Bonus' [groupbox]
+    h id=-31938 class=Button                       text='None' [autoradio, checked=1]
+    h id=-31937 class=Button                       text='Tie' [autoradio, checked=0]
+    h id=-31936 class=Button                       text='Red' [autoradio, checked=0]
+    h id=-31935 class=Button                       text='Blue' [autoradio, checked=0]
+    h id=-31934 class=Button                       text='' [autoradio, checked=0]
+    h id=-31933 class=Button                       text='Sound Effects' [groupbox]
+    h id=-31932 class=Button                       text='Play Sounds' [checkbox, checked=0]
+    h id=-31931 class=Button                       text='Match Timer' [groupbox]
+    h id=-31930 class=Static                       text='0:15'
+    h id=-31929 class=Static                       text=''
+    h id=-31928 class=Button                       text='Start Match' [push]
+    h id=-31927 class=Button                       text='End Early' [push]
+    h id=-31926 class=Button                       text='Reset Timer' [push]
+    h id=-31925 class=Button                       text='Field' [groupbox]
+    h id=-31924 class=ComboBox                     text='Main Field' [items=['Main Field', 'Field B'], selected=0]
+    h id=-31923 class=Static                       text=''
+    h id=-31922 class=Button                       text='Custom Match Length' [groupbox]
+    h id=-31921 class=Button                       text='Set Time' [push]
+    h id=-31920 class=Button                       text='Audience Display' [groupbox]
+    h id=-31919 class=Button                       text='Display Options' [groupbox]
+    h id=-31918 class=ComboBox                     text='' [items=[], selected=-1]
+    h id=-31917 class=Button                       text='Show Results Automatically' [checkbox, checked=1]
+    h id=-31916 class=Button                       text='Field Control Status' [groupbox]
+      h id=-31915 class=Static                       text=''
+      h id=-31914 class=Static                       text=''
+      h id=-31913 class=Static                       text=''
+      h id=-31912 class=Static                       text=''
+    h id=-31911 class=Static                       text=''
+    h id=-31910 class=Button                       text='None' [radio, checked=0]
+    h id=-31909 class=Button                       text='Logo' [radio, checked=0]
+    h id=-31908 class=Button                       text='Up Next' [radio, checked=0]
+    h id=-31907 class=Button                       text='In-Match' [radio, checked=1]
+    h id=-31906 class=Button                       text='Saved Match Results' [radio, checked=0]
+    h id=-31905 class=Button                       text='Schedule' [radio, checked=0]
+    h id=-31904 class=Button                       text='Rankings' [radio, checked=0]
+    h id=-31903 class=Button                       text='Skills Rankings' [radio, checked=0]
+    h id=-31902 class=Button                       text='Alliance Selection' [radio, checked=0]
+    h id=-31901 class=Button                       text='Elim Bracket' [radio, checked=0]
+    h id=-31900 class=Button                       text='Award Slides' [radio, checked=0]
+    h id=-31899 class=Button                       text='Inspection' [radio, checked=0]
+  V id=0      class=msctls_statusbar32           text=''
+  V id=-31719 class=_wx_SysTabCtl32              text=''
+    V id=-31718 class=wxWindowNR                   text='panel'
+      V id=-31717 class=wxWindowNR                   text='panel'
+        V id=-31716 class=Static                       text='Please select a match from the tree on the left'
+        V id=-31715 class=Static                       text='- Expand folders by clicking on the "+" icon next to the folder.\n- Left click on a match to select it for score entry.\n- Right click on a match to queue it on the field or to show the score on the audience display.\n- Right click on the "Field Test Match" to queue a fake match.'
+        h id=-31714 class=Static                       text=''
+        h id=252    class=Static                       text=''
+        h id=-31713 class=wxWindowNR                   text='scoringPanel'
+          h id=-31712 class=wxWindowNR                   text='a1_panel'
+            h id=-31711 class=Button                       text='a1_box' [groupbox]
+              h id=-31710 class=wxWindowNR                   text='m_panel5'
+                h id=-31709 class=Static                       text='Robots in Midfield'
+                h id=-1     class=Edit                         text='0'
+                h id=-31708 class=msctls_updown32              text=''
+                h id=-31707 class=Button                       text='Autonomous Winner' [checkbox, checked=0]
+                h id=-31706 class=Button                       text='Autonomous Tie' [checkbox, checked=0]
+                h id=-31705 class=Button                       text='Autonomous WP' [checkbox, checked=0]
+                h id=-31704 class=Static                       text='Final Score:'
+                h id=-31703 class=Static                       text='0'
+                h id=-31702 class=Static                       text=''
+                h id=-31701 class=wxWindowNR                   text='a1_teams_panel'
+          h id=-31700 class=wxWindowNR                   text='common_panel'
+            h id=-31699 class=Button                       text='Goals' [groupbox]
+              h id=-31698 class=wxWindowNR                   text='m_panel10'
+                h id=-31697 class=Static                       text='Goals'
+                h id=-31696 class=Static                       text='Red Pins'
+                h id=-31695 class=Static                       text='Blue Pins'
+                h id=-31694 class=Static                       text='Yellow Pins'
+                h id=-31693 class=Static                       text='Toggle'
+                h id=-31692 class=Static                       text='Red Quadrant 1'
+                h id=-1     class=Edit                         text='0'
+                h id=-31691 class=msctls_updown32              text=''
+                h id=-1     class=Edit                         text='0'
+                h id=-31690 class=msctls_updown32              text=''
+                h id=-1     class=Edit                         text='0'
+                h id=-31689 class=msctls_updown32              text=''
+                h id=-31688 class=wxWindowNR                   text='bg_match_red_quad_1_toggle'
+                  h id=-31687 class=ComboBox                     text='Yellow' [items=['Yellow', 'Red', 'Blue'], selected=0]
+                h id=-31686 class=Static                       text='Red Quadrant 2'
+                h id=-1     class=Edit                         text='0'
+                h id=-31685 class=msctls_updown32              text=''
+                h id=-1     class=Edit                         text='0'
+                h id=-31684 class=msctls_updown32              text=''
+                h id=-1     class=Edit                         text='0'
+                h id=-31683 class=msctls_updown32              text=''
+                h id=-31682 class=wxWindowNR                   text='bg_match_red_quad_2_toggle'
+                  h id=-31681 class=ComboBox                     text='Yellow' [items=['Yellow', 'Red', 'Blue'], selected=0]
+                h id=-31680 class=Static                       text='Blue Quadrant 1'
+                h id=-1     class=Edit                         text='0'
+                h id=-31679 class=msctls_updown32              text=''
+                h id=-1     class=Edit                         text='0'
+                h id=-31678 class=msctls_updown32              text=''
+                h id=-1     class=Edit                         text='0'
+                h id=-31677 class=msctls_updown32              text=''
+                h id=-31676 class=wxWindowNR                   text='bg_match_blue_quad_1_toggle'
+                  h id=-31675 class=ComboBox                     text='Yellow' [items=['Yellow', 'Red', 'Blue'], selected=0]
+                h id=-31674 class=Static                       text='Blue Quadrant 2'
+                h id=-1     class=Edit                         text='0'
+                h id=-31673 class=msctls_updown32              text=''
+                h id=-1     class=Edit                         text='0'
+                h id=-31672 class=msctls_updown32              text=''
+                h id=-1     class=Edit                         text='0'
+                h id=-31671 class=msctls_updown32              text=''
+                h id=-31670 class=wxWindowNR                   text='bg_match_blue_quad_2_toggle'
+                  h id=-31669 class=ComboBox                     text='Yellow' [items=['Yellow', 'Red', 'Blue'], selected=0]
+                h id=-31668 class=Static                       text='Center'
+                h id=-1     class=Edit                         text='0'
+                h id=-31667 class=msctls_updown32              text=''
+                h id=-1     class=Edit                         text='0'
+                h id=-31666 class=msctls_updown32              text=''
+                h id=-1     class=Edit                         text='0'
+                h id=-31665 class=msctls_updown32              text=''
+          h id=-31664 class=wxWindowNR                   text='a2_panel'
+            h id=-31663 class=Button                       text='a2_box' [groupbox]
+              h id=-31662 class=wxWindowNR                   text='m_panel51'
+                h id=-31661 class=Static                       text='Robots in Midfield'
+                h id=-1     class=Edit                         text='0'
+                h id=-31660 class=msctls_updown32              text=''
+                h id=-31659 class=Button                       text='Autonomous Winner' [checkbox, checked=0]
+                h id=-31658 class=Button                       text='Autonomous Tie' [checkbox, checked=0]
+                h id=-31657 class=Button                       text='Autonomous WP' [checkbox, checked=0]
+                h id=-31656 class=Static                       text='Final Score:'
+                h id=-31655 class=Static                       text='0'
+                h id=-31654 class=Static                       text=''
+                h id=-31653 class=wxWindowNR                   text='a2_teams_panel'
+        h id=253    class=Static                       text=''
+        h id=-31652 class=Static                       text=''
+        h id=254    class=Static                       text=''
+        h id=-31651 class=Static                       text=''
+        h id=255    class=Static                       text="Score the match and click 'Save Scores' to make the match official"
+        h id=-31650 class=Button                       text='Save Scores' [push]
+        h id=-31649 class=Button                       text='Reset Scores' [push]
+        h id=-31648 class=Button                       text='Unscore Match' [push]
+        h id=-31647 class=Button                       text='View Score History' [push]
+      V id=-31646 class=wxWindowNR                   text='panel'
+        V id=-31645 class=SysTreeView32                text=''
+    h id=-31644 class=wxWindowNR                   text='panel'
+      h id=-31643 class=ComboBox                     text='Qualification Rankings' [items=['Qualification Rankings'], selected=0]
+      h id=-31642 class=SysListView32                text=''
+        h id=0      class=SysHeader32                  text=''
+    h id=1      class=msctls_updown32              text=''
+    h id=-31641 class=wxWindowNR                   text='panel'
+      h id=-31640 class=SysListView32                text=''
+        h id=0      class=SysHeader32                  text=''
+      h id=256    class=Static                       text='Number of teams: 12'
+      h id=-31639 class=wxWindowNR                   text='panel'
+        h id=-31638 class=wxWindowNR                   text='panel'
+          h id=-31637 class=wxWindowNR                   text='panel'
+            h id=-31636 class=Static                       text='Team Number'
+            h id=-31635 class=Edit                         text=''
+            h id=-31634 class=Static                       text='Team Name'
+            h id=-31633 class=Edit                         text=''
+            h id=-31632 class=Static                       text='City'
+            h id=-31631 class=Edit                         text=''
+            h id=-31630 class=Static                       text='State'
+            h id=-31629 class=Edit                         text=''
+            h id=-31628 class=Static                       text='Country'
+            h id=-31627 class=Edit                         text=''
+            h id=-31626 class=Static                       text='Short Name'
+            h id=-31625 class=Edit                         text=''
+            h id=-31624 class=Static                       text='School'
+            h id=-31623 class=Edit                         text=''
+            h id=-31622 class=Static                       text='Sponsors'
+            h id=-31621 class=Edit                         text=''
+            h id=-31620 class=Static                       text='Age Group'
+            h id=-31619 class=ComboBox                     text='' [items=['Elementary', 'Middle School', 'High School', 'College'], selected=-1]
+            h id=-31618 class=Static                       text='Checked In'
+            h id=-31617 class=Button                       text='' [checkbox, checked=0]
+            h id=-31616 class=Static                       text='Division Id'
+            h id=-31615 class=Edit                         text=''
+          h id=-31614 class=Button                       text='Save' [push]
+          h id=-31613 class=Button                       text='Revert' [push]
+        h id=103    class=Button                       text='Add New Team' [push]
+        h id=104    class=Button                       text='Delete Selected Team' [push]
+        h id=105    class=Button                       text='DQ Selected Team From Event' [push]
+        h id=-31612 class=Static                       text=''
+        h id=-31611 class=Static                       text=''
+    h id=-31610 class=wxWindowNR                   text='panel'
+      h id=-31609 class=Static                       text='Team Number'
+      h id=-31608 class=Static                       text='Team Name'
+      h id=-31607 class=Static                       text='Location'
+      h id=-31606 class=Static                       text='School'
+      h id=-31605 class=Static                       text='Sponsors'
+      h id=-31604 class=Static                       text='Age Group'
+      h id=-31603 class=ComboBox                     text='' [items=['All Teams', '1', '3', '5', '7', '9', '11', '13', '15', '17', '19', '21', '23'], selected=-1]
+        h id=1001   class=Edit                         text=''
+      h id=-31602 class=Static                       text=''
+      h id=-31601 class=Static                       text=''
+      h id=-31600 class=Static                       text=''
+      h id=-31599 class=Static                       text=''
+      h id=-31598 class=Static                       text=''
+      h id=-31597 class=Button                       text='Check In' [push]
+      h id=-31596 class=SysListView32                text=''
+        h id=0      class=SysHeader32                  text=''
+      h id=-31595 class=Button                       text='Remove Check In' [push]
+      h id=-31594 class=Button                       text='Show all divisions' [checkbox, checked=0]
+      h id=-31593 class=Button                       text='Select Team to Check In' [groupbox]
+      h id=-31592 class=Button                       text='Teams Currently Checked In' [groupbox]
+    h id=-31591 class=wxWindowNR                   text='panel'
+      h id=-31590 class=wxWindowNR                   text='panel'
+        h id=-31589 class=Button                       text='Available Teams' [groupbox]
+        h id=-31588 class=SysListView32                text=''
+          h id=0      class=SysHeader32                  text=''
+        h id=-31587 class=Button                       text='Team Actions' [groupbox]
+        h id=-31586 class=Button                       text='Selection Flow Actions' [groupbox]
+        h id=-31585 class=Button                       text='Start Alliance Selection' [push]
+        h id=-31584 class=Button                       text='Add Team >' [push]
+        h id=-31583 class=Button                       text='< Undo Last Pick' [push]
+        h id=-31582 class=Button                       text='Make Team Eligible' [push]
+        h id=-31581 class=Button                       text='Reset Alliances' [push]
+        h id=-31580 class=Button                       text='Finalize Alliances' [push]
+        h id=-31579 class=Button                       text='Unlock Qualifications' [push]
+        h id=-31578 class=Button                       text='Make Team Eligible' [push]
+        h id=-31577 class=Button                       text='Continue Alliance Selection' [push]
+        h id=-31576 class=Button                       text='Unlock Qualifications' [push]
+      h id=-31575 class=wxWindowNR                   text='panel'
+        h id=-31574 class=Button                       text='Current Alliances' [groupbox]
+        h id=-31573 class=SysListView32                text=''
+          h id=0      class=SysHeader32                  text=''
+    h id=-31572 class=wxWindowNR                   text='panel'
+      h id=-31571 class=_wx_SysTabCtl32              text=''
+        h id=-31570 class=wxWindowNR                   text='panel'
+          h id=-31569 class=SysListView32                text=''
+            h id=0      class=SysHeader32                  text=''
+          h id=-31568 class=Static                       text='Right click on a score to edit / remove or display on screen.'
+          h id=-31567 class=Static                       text='Number of scores: 0'
+        h id=-31566 class=wxWindowNR                   text='panel'
+          h id=-31565 class=SysListView32                text=''
+            h id=0      class=SysHeader32                  text=''
+          h id=-31564 class=Static                       text='Right click on a score to edit / remove or display on screen.'
+          h id=-31563 class=Static                       text='Number of scores: 0'
+        h id=1      class=msctls_updown32              text=''
+        h id=-31562 class=SysListView32                text=''
+          h id=0      class=SysHeader32                  text=''
+      h id=-31561 class=wxWindowNR                   text='panel'
+        h id=-31560 class=wxWindowNR                   text='panel'
+          h id=-31559 class=Button                       text='Add Score' [groupbox]
+          h id=-31558 class=Static                       text='Team Number'
+          h id=-31557 class=ComboBox                     text='' [items=['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '23', '24'], selected=-1]
+            h id=1001   class=Edit                         text=''
+          h id=-31556 class=Static                       text=''
+          h id=-31555 class=Static                       text=''
+          h id=-31554 class=wxWindowNR                   text='skillsPanel'
+            h id=-31712 class=wxWindowNR                   text='a1_panel'
+              h id=-31553 class=Button                       text='Skills Challenge' [groupbox]
+                h id=-31710 class=wxWindowNR                   text='m_panel5'
+                  h id=-31552 class=Static                       text='Goals'
+                  h id=-31551 class=Static                       text='Red Pins'
+                  h id=-31550 class=Static                       text='Blue Pins'
+                  h id=-31549 class=Static                       text='Yellow Pins'
+                  h id=-31548 class=Static                       text='Toggle'
+                  h id=-31547 class=Static                       text='Red Quadrant 1'
+                  h id=-1     class=Edit                         text='0'
+                  h id=-31546 class=msctls_updown32              text=''
+                  h id=-1     class=Edit                         text='0'
+                  h id=-31545 class=msctls_updown32              text=''
+                  h id=-31544 class=wxWindowNR                   text='bg_a1_red_quad_1_toggle'
+                    h id=-31543 class=ComboBox                     text='Yellow' [items=['Yellow', 'Red', 'Blue'], selected=0]
+                  h id=-31542 class=Static                       text='Red Quadrant 2'
+                  h id=-1     class=Edit                         text='0'
+                  h id=-31541 class=msctls_updown32              text=''
+                  h id=-1     class=Edit                         text='0'
+                  h id=-31540 class=msctls_updown32              text=''
+                  h id=-31539 class=wxWindowNR                   text='bg_a1_red_quad_2_toggle'
+                    h id=-31538 class=ComboBox                     text='Yellow' [items=['Yellow', 'Red', 'Blue'], selected=0]
+                  h id=-31537 class=Static                       text='Blue Quadrant 1'
+                  h id=-1     class=Edit                         text='0'
+                  h id=-31536 class=msctls_updown32              text=''
+                  h id=-1     class=Edit                         text='0'
+                  h id=-31535 class=msctls_updown32              text=''
+                  h id=-31534 class=wxWindowNR                   text='bg_a1_blue_quad_1_toggle'
+                    h id=-31533 class=ComboBox                     text='Yellow' [items=['Yellow', 'Red', 'Blue'], selected=0]
+                  h id=-31532 class=Static                       text='Blue Quadrant 2'
+                  h id=-1     class=Edit                         text='0'
+                  h id=-31531 class=msctls_updown32              text=''
+                  h id=-1     class=Edit                         text='0'
+                  h id=-31530 class=msctls_updown32              text=''
+                  h id=-31529 class=wxWindowNR                   text='bg_a1_blue_quad_2_toggle'
+                    h id=-31528 class=ComboBox                     text='Yellow' [items=['Yellow', 'Red', 'Blue'], selected=0]
+                  h id=-31527 class=Static                       text='Center'
+                  h id=-1     class=Edit                         text='0'
+                  h id=-31526 class=msctls_updown32              text=''
+                  h id=-1     class=Edit                         text='0'
+                  h id=-31525 class=msctls_updown32              text=''
+                  h id=-1     class=Edit                         text='0'
+                  h id=-31524 class=msctls_updown32              text=''
+                  h id=-31709 class=Static                       text='Robots in Midfield'
+                  h id=-1     class=Edit                         text='0'
+                  h id=-31708 class=msctls_updown32              text=''
+                  h id=-31523 class=Static                       text=''
+                  h id=-31522 class=Static                       text='Skills Stop Time'
+                  h id=-1     class=Edit                         text='0'
+                  h id=-31521 class=msctls_updown32              text=''
+                  h id=-31704 class=Static                       text='Final Score:'
+                  h id=-31703 class=Static                       text='0'
+          h id=-31520 class=Button                       text='Driving Skills' [radio, checked=0]
+          h id=-31519 class=Button                       text='Autonomous Coding Skills' [radio, checked=1]
+          h id=-31518 class=Button                       text='Add Autonomous Coding Skills Score' [button]
+          h id=-31517 class=Button                       text='Clear Inputs' [push]
+        h id=-31516 class=wxWindowNR                   text='panel'
+          h id=-31515 class=Button                       text='Field Set' [groupbox]
+          h id=-31514 class=Static                       text="To control a skills challenge match with a field set, select the field set from the\ndropdown menu and click the 'Queue Autonomous Coding Skills' or 'Queue Driving\nSkills' button, respectively.  By default, only the dedicated skills challenge fields are\nshown, select the checkbox to show all fields."
+          h id=-31513 class=Button                       text='Queue Driving Skills' [push]
+          h id=-31512 class=Button                       text='Queue Autonomous Coding Skills' [push]
+          h id=-31511 class=ComboBox                     text='' [items=['Skills Field Set #1', 'Skills Field Set #2'], selected=-1]
+          h id=-31510 class=Button                       text='Show all field sets in dropdown' [checkbox, checked=0]
+    h id=-31509 class=wxWindowNR                   text='panel'
+      h id=-31508 class=SysListView32                text=''
+        h id=0      class=SysHeader32                  text=''
+      h id=-31507 class=wxWindowNR                   text='panel'
+        h id=-31506 class=Button                       text='Assign Presentation Score' [groupbox]
+        h id=-31505 class=Static                       text='Team Number'
+        h id=-31504 class=Edit                         text=''
+        h id=-31503 class=Static                       text='Team Name'
+        h id=-31502 class=Edit                         text=''
+        h id=-31501 class=Static                       text='Presentation Score'
+        h id=-1     class=Edit                         text='0'
+        h id=-31500 class=msctls_updown32              text=''
+        h id=-31499 class=Button                       text='Save Score' [push]
+    h id=-31498 class=wxWindowNR                   text='panel'
+      h id=-31497 class=wxWindowNR                   text='panel'
+        h id=-31496 class=Button                       text='Match Schedule' [groupbox]
+        h id=-31495 class=ComboBox                     text='All Teams' [items=['All Teams'], selected=0]
+        h id=-31494 class=Static                       text='Show matches for:'
+        h id=-31493 class=SysListView32                text=''
+          h id=0      class=SysHeader32                  text=''
+    h id=-31492 class=wxWindowNR                   text='panel'
+      h id=-31491 class=SysListView32                text=''
+        h id=0      class=SysHeader32                  text=''
+      h id=-31490 class=Button                       text='Exclude other divsions from list' [checkbox, checked=1]
+      h id=-31489 class=wxWindowNR                   text='panel'
+        h id=-31488 class=Button                       text='Assign Award Winner' [groupbox]
+        h id=-31487 class=Static                       text='Award:'
+        h id=-31486 class=Static                       text='Please select an award'
+        h id=-31485 class=Static                       text='Team Number'
+        h id=-31481 class=Static                       text='Name'
+        h id=-31480 class=Edit                         text=''
+        h id=-31479 class=Static                       text='Description'
+        h id=-31478 class=Edit                         text=''
+        h id=-31477 class=Button                       text='Save' [push]
+        h id=-31476 class=Button                       text='Clear Inputs' [push]
+        h id=-31475 class=Button                       text='Auto Fill Winners' [groupbox]
+        h id=-31474 class=Button                       text='Auto Fill Winners' [push]
+        h id=-31473 class=Static                       text='Awards that have winners that are derived from tournament data for the\ncurrent division may have their winners filled in automatically. Click the\nabove button to perform this action.'
+        h id=-31472 class=Static                       text="WARNING: Auto-filling the winners of awards will overwrite the values of\ntheir current winners. Awards that cannot be auto-filled, or where\nauto-filling doesn't apply will not be overwritten."
+        h id=-30879 class=ComboBox                     text='' [items=['', '1 - Team 1', '2 - Team 2', '3 - Team 3', '4 - Team 4', '5 - Team 5', '6 - Team 6', '7 - Team 7', '8 - Team 8', '9 - Team 9', '10 - Team 10', '11 - Team 11', '12 - Team 12', '13 - Team 13', '14 - Team 14', '15 - Team 15', '16 - Team 16', '17 - Team 17', '18 - Team 18', '19 - Team 19', '20 - Team 20', '21 - Team 21', '22 - Team 22', '23 - Team 23', '24 - Team 24'], selected=-1]
+        h id=-30878 class=ComboBox                     text='' [items=['', '1 - Team 1', '3 - Team 3', '5 - Team 5', '7 - Team 7', '9 - Team 9', '11 - Team 11', '13 - Team 13', '15 - Team 15', '17 - Team 17', '19 - Team 19', '21 - Team 21', '23 - Team 23'], selected=-1]
+        h id=-30877 class=ComboBox                     text='' [items=['', '2 - Team 2', '4 - Team 4', '6 - Team 6', '8 - Team 8', '10 - Team 10', '12 - Team 12', '14 - Team 14', '16 - Team 16', '18 - Team 18', '20 - Team 20', '22 - Team 22', '24 - Team 24'], selected=-1]
+    h id=-31471 class=wxWindowNR                   text=''
+      h id=-31470 class=Button                       text='Preview' [groupbox]
+      h id=-31469 class=wxWindowNR                   text='panel'
+        h id=-31468 class=wxWindowNR                   text='panel'
+      h id=-31467 class=Button                       text='Display Settings' [groupbox]
+        h id=-31466 class=Static                       text='Field Set'
+        h id=-31465 class=ComboBox                     text='Match Field Set #1' [items=['Match Field Set #1', 'Match Field Set #2', 'Skills Field Set #1', 'Skills Field Set #2'], selected=0]
+        h id=-31464 class=Button                       text='Screen Selection' [groupbox]
+        h id=-31463 class=Button                       text='Up Next' [autoradio, checked=0]
+        h id=-31462 class=Button                       text='Match Results' [autoradio, checked=0]
+        h id=-31461 class=Button                       text='Award Slides' [autoradio, checked=0]
+        h id=-31460 class=Button                       text='Logo' [autoradio, checked=0]
+        h id=-31459 class=Button                       text='Field Set Controlled' [autoradio, checked=1]
+        h id=-31458 class=Button                       text='' [autoradio, checked=0]
+        h id=-31457 class=Button                       text='Send Preview to Live' [push]
+      h id=-31456 class=Button                       text='Live Audience Display' [groupbox]
+      h id=-31455 class=wxWindowNR                   text='panel'
+        h id=-31454 class=wxWindowNR                   text='panel'
+      h id=-31453 class=Button                       text='Slide List' [groupbox]
+        h id=-31452 class=SysListView32                text=''
+          h id=0      class=SysHeader32                  text=''
+        h id=-31451 class=Button                       text='Add Slide' [push]
+        h id=-31450 class=Button                       text='Auto Add Slides' [push]
+        h id=-31449 class=Button                       text='Add Speaker Slides' [push]
+        h id=-31448 class=Button                       text='Add Separator' [push]
+        h id=-31447 class=Static                       text=''
+        h id=-31446 class=Button                       text='Remove Selection' [push]
+        h id=-31445 class=Static                       text=''
+        h id=-31444 class=Button                       text='Clear Highlighting' [push]
+        h id=-31443 class=Static                       text=''
+        h id=-31442 class=Button                       text='Auto Preview' [checkbox, checked=1]
+        h id=-31441 class=Button                       text='Send To Preview' [push]
+      h id=-31440 class=Button                       text='Slide Data' [groupbox]
+        h id=-31439 class=wxWindowNR                   text='panel'
+          h id=-31438 class=wxWindowNR                   text='panel'
+            h id=-31437 class=Static                       text='Type:'
+            h id=-31436 class=Static                       text='Intro'
+            h id=-31435 class=Edit                         text=''
+            h id=-31434 class=Static                       text='Slide Title:'
+            h id=-31433 class=Button                       text='' [checkbox, checked=0]
+            h id=-31432 class=Static                       text='Use Display Overlay:'
+          h id=-31431 class=wxWindowNR                   text='panel'
+            h id=-31430 class=Static                       text='Type:'
+            h id=-31429 class=Static                       text='Single Award, Single Division'
+            h id=-31428 class=Edit                         text=''
+            h id=-31427 class=Static                       text='Slide Title:'
+            h id=-31426 class=Button                       text='' [checkbox, checked=0]
+            h id=-31425 class=Static                       text='Use Display Overlay:'
+            h id=-31424 class=Button                       text='' [checkbox, checked=0]
+            h id=-31423 class=Static                       text='Use Custom Slide Title:'
+            h id=-31422 class=Button                       text='Logo' [groupbox]
+            h id=-31421 class=Button                       text='VRC' [autoradio, checked=1]
+            h id=-31420 class=Button                       text='VIQ' [autoradio, checked=0]
+            h id=-31419 class=Button                       text='VEXU' [autoradio, checked=0]
+            h id=-31418 class=Button                       text='Worlds' [autoradio, checked=0]
+            h id=-31417 class=Button                       text='RADC' [autoradio, checked=0]
+            h id=-31416 class=Button                       text='Auto' [autoradio, checked=0]
+            h id=-31415 class=Button                       text='' [autoradio, checked=0]
+            h id=-31414 class=ComboBox                     text='' [items=['', 'Event Wide'], selected=-1]
+            h id=-31413 class=Static                       text='Division:'
+            h id=-31412 class=ComboBox                     text='' [items=[''], selected=0]
+            h id=-31411 class=Static                       text='Award:'
+          h id=-31410 class=wxWindowNR                   text='panel'
+            h id=-31409 class=Static                       text='Type:'
+            h id=-31408 class=Static                       text='Single Award, Multiple Division'
+            h id=-31407 class=Edit                         text=''
+            h id=-31406 class=Static                       text='Slide Title:'
+            h id=-31405 class=Button                       text='' [checkbox, checked=0]
+            h id=-31404 class=Static                       text='Use Custom Slide Title:'
+            h id=-31403 class=Button                       text='Logo' [groupbox]
+            h id=-31402 class=Button                       text='VRC' [autoradio, checked=1]
+            h id=-31401 class=Button                       text='VIQ' [autoradio, checked=0]
+            h id=-31400 class=Button                       text='VEXU' [autoradio, checked=0]
+            h id=-31399 class=Button                       text='Worlds' [autoradio, checked=0]
+            h id=-31398 class=Button                       text='RADC' [autoradio, checked=0]
+            h id=-31397 class=Button                       text='Auto' [autoradio, checked=0]
+            h id=-31396 class=Button                       text='' [autoradio, checked=0]
+            h id=-31395 class=ComboBox                     text='' [items=['', 'Sportsmanship Award', 'Judges Award', 'Design Award', 'Tournament Champion', 'Tournament Champion', 'Excellence Award'], selected=-1]
+            h id=-31394 class=ComboBox                     text='Event Wide' [items=['', 'Event Wide'], selected=1]
+            h id=-31393 class=Button                       text='Add' [push]
+            h id=-31392 class=Button                       text='Add All' [push]
+            h id=-31391 class=Static                       text='Division:'
+            h id=-31390 class=Static                       text='Award:'
+            h id=-31389 class=SysListView32                text=''
+              h id=0      class=SysHeader32                  text=''
+            h id=-31388 class=Static                       text='Selected\nDivisions:'
+            h id=-31387 class=Button                       text='Remove' [push]
+            h id=-31386 class=Button                       text='Remove All' [push]
+          h id=-31385 class=wxWindowNR                   text='panel'
+            h id=-31384 class=Static                       text='Type:'
+            h id=-31383 class=Static                       text='Multiple Awards, Single Division'
+            h id=-31382 class=Edit                         text=''
+            h id=-31381 class=Static                       text='Slide Title:'
+            h id=-31380 class=Button                       text='' [checkbox, checked=0]
+            h id=-31379 class=Static                       text='Use Display Overlay:'
+            h id=-31378 class=Button                       text='' [checkbox, checked=0]
+            h id=-31377 class=Static                       text='Use Custom Slide Title:'
+            h id=-31376 class=Button                       text='Logo' [groupbox]
+            h id=-31375 class=Button                       text='VRC' [autoradio, checked=1]
+            h id=-31374 class=Button                       text='VIQ' [autoradio, checked=0]
+            h id=-31373 class=Button                       text='VEXU' [autoradio, checked=0]
+            h id=-31372 class=Button                       text='Worlds' [autoradio, checked=0]
+            h id=-31371 class=Button                       text='RADC' [autoradio, checked=0]
+            h id=-31370 class=Button                       text='Auto' [autoradio, checked=0]
+            h id=-31369 class=Button                       text='' [autoradio, checked=0]
+            h id=-31368 class=ComboBox                     text='Event Wide' [items=['', 'Event Wide'], selected=1]
+            h id=-31367 class=ComboBox                     text='' [items=['', 'Sportsmanship Award', 'Judges Award', 'Design Award', 'Tournament Champion', 'Tournament Champion', 'Excellence Award'], selected=0]
+            h id=-31366 class=Button                       text='Add' [push]
+            h id=-31365 class=Button                       text='Add All' [push]
+            h id=-31364 class=Static                       text='Division:'
+            h id=-31363 class=Static                       text='Award:'
+            h id=-31362 class=SysListView32                text=''
+              h id=0      class=SysHeader32                  text=''
+            h id=-31361 class=Static                       text='Selected\nAwards:'
+            h id=-31360 class=Button                       text='Remove' [push]
+            h id=-31359 class=Button                       text='Remove All' [push]
+          h id=-31358 class=wxWindowNR                   text='panel'
+            h id=-31357 class=Static                       text='Type:'
+            h id=-31356 class=Static                       text='Elimination Alliance'
+            h id=-31355 class=Edit                         text=''
+            h id=-31354 class=Static                       text='Slide Title:'
+            h id=-31353 class=Button                       text='' [checkbox, checked=1]
+            h id=-31352 class=Static                       text='Use Display Overlay:'
+            h id=-31351 class=Edit                         text=''
+            h id=-31350 class=Static                       text='Slide Name:'
+            h id=-31349 class=Button                       text='Logo' [groupbox]
+            h id=-31348 class=Button                       text='VRC' [autoradio, checked=1]
+            h id=-31347 class=Button                       text='VIQ' [autoradio, checked=0]
+            h id=-31346 class=Button                       text='VEXU' [autoradio, checked=0]
+            h id=-31345 class=Button                       text='Worlds' [autoradio, checked=0]
+            h id=-31344 class=Button                       text='RADC' [autoradio, checked=0]
+            h id=-31343 class=Button                       text='Auto' [autoradio, checked=0]
+            h id=-31342 class=Button                       text='' [autoradio, checked=0]
+            h id=-31341 class=ComboBox                     text='' [items=['', 'Division 1', 'Division 2'], selected=-1]
+            h id=-31340 class=Static                       text='Division:'
+            h id=-31339 class=ComboBox                     text='' [items=['', 'Winner', 'Finalist 1', 'Finalist 2', 'Runner Up'], selected=0]
+            h id=-31338 class=Static                       text='Alliance:'
+          h id=-31337 class=wxWindowNR                   text='panel'
+            h id=-31336 class=Static                       text='Type:'
+            h id=-31335 class=Static                       text='Speaker'
+            h id=-31334 class=Edit                         text=''
+            h id=-31333 class=Static                       text='Slide Title:'
+            h id=-31332 class=Button                       text='' [checkbox, checked=0]
+            h id=-31331 class=Static                       text='Use Display Overlay:'
+            h id=-31330 class=Button                       text='Logo' [groupbox]
+            h id=-31329 class=Button                       text='VRC' [autoradio, checked=1]
+            h id=-31328 class=Button                       text='VIQ' [autoradio, checked=0]
+            h id=-31327 class=Button                       text='VEXU' [autoradio, checked=0]
+            h id=-31326 class=Button                       text='Worlds' [autoradio, checked=0]
+            h id=-31325 class=Button                       text='RADC' [autoradio, checked=0]
+            h id=-31324 class=Button                       text='Auto' [autoradio, checked=0]
+            h id=-31323 class=Button                       text='' [autoradio, checked=0]
+            h id=-31322 class=Edit                         text=''
+            h id=-31321 class=Static                       text='Name:'
+            h id=-31320 class=Edit                         text=''
+            h id=-31319 class=Static                       text='Title:'
+            h id=-31318 class=Edit                         text=''
+            h id=-31317 class=Static                       text='Company:'
+          h id=-31316 class=wxWindowNR                   text='panel'
+            h id=-31315 class=Static                       text='Type:'
+            h id=-31314 class=Static                       text='Multiple Speakers'
+            h id=-31313 class=Edit                         text=''
+            h id=-31312 class=Static                       text='Slide Title:'
+            h id=-31311 class=Edit                         text=''
+            h id=-31310 class=Static                       text='Name:'
+            h id=-31309 class=Edit                         text=''
+            h id=-31308 class=Static                       text='Title:'
+            h id=-31307 class=Edit                         text=''
+            h id=-31306 class=Static                       text='Company:'
+            h id=-31305 class=Button                       text='Add' [push]
+            h id=-31304 class=SysListView32                text=''
+              h id=0      class=SysHeader32                  text=''
+            h id=-31303 class=Button                       text='Remove' [push]
+            h id=-31302 class=Static                       text='Speakers:'
+          h id=-31301 class=wxWindowNR                   text='panel'
+            h id=-31300 class=Static                       text='Type:'
+            h id=-31299 class=Static                       text='Image'
+            h id=-31298 class=Edit                         text=''
+            h id=-31297 class=Static                       text='Slide Title:'
+            h id=-31296 class=Button                       text='' [checkbox, checked=0]
+            h id=-31295 class=Static                       text='Use Display Overlay:'
+            h id=-31294 class=Button                       text='Select File' [push]
+          h id=-31293 class=wxWindowNR                   text='panel'
+            h id=-31292 class=Static                       text='Type:'
+            h id=-31291 class=Static                       text='Separator'
+            h id=-31290 class=Edit                         text=''
+            h id=-31289 class=Static                       text='Slide Title:'
+          h id=-31288 class=wxWindowNR                   text='panel'
+            h id=-31287 class=Static                       text='Type:'
+            h id=-31286 class=Static                       text='Custom Single Award, Single Division'
+            h id=-31285 class=Edit                         text=''
+            h id=-31284 class=Static                       text='Slide Title:'
+            h id=-31283 class=Button                       text='' [checkbox, checked=0]
+            h id=-31282 class=Static                       text='Use Display Overlay:'
+            h id=-31281 class=Edit                         text=''
+            h id=-31280 class=Static                       text='Line 1:'
+            h id=-31279 class=Edit                         text=''
+            h id=-31278 class=Static                       text='Line 2:'
+            h id=-31277 class=Button                       text='Logo' [groupbox]
+            h id=-31276 class=Button                       text='VRC' [autoradio, checked=1]
+            h id=-31275 class=Button                       text='VIQ' [autoradio, checked=0]
+            h id=-31274 class=Button                       text='VEXU' [autoradio, checked=0]
+            h id=-31273 class=Button                       text='Worlds' [autoradio, checked=0]
+            h id=-31272 class=Button                       text='RADC' [autoradio, checked=0]
+            h id=-31271 class=Button                       text='Auto' [autoradio, checked=0]
+            h id=-31270 class=Button                       text='' [autoradio, checked=0]
+          h id=-31269 class=wxWindowNR                   text='panel'
+            h id=-31268 class=Static                       text='Type:'
+            h id=-31267 class=Static                       text='Custom Multiple Awards'
+            h id=-31266 class=Edit                         text=''
+            h id=-31265 class=Static                       text='Slide Title:'
+            h id=-31264 class=Button                       text='' [checkbox, checked=0]
+            h id=-31263 class=Static                       text='Use Display Overlay:'
+            h id=-31262 class=Button                       text='Logo' [groupbox]
+            h id=-31261 class=Button                       text='VRC' [autoradio, checked=1]
+            h id=-31260 class=Button                       text='VIQ' [autoradio, checked=0]
+            h id=-31259 class=Button                       text='VEXU' [autoradio, checked=0]
+            h id=-31258 class=Button                       text='Worlds' [autoradio, checked=0]
+            h id=-31257 class=Button                       text='RADC' [autoradio, checked=0]
+            h id=-31256 class=Button                       text='Auto' [autoradio, checked=0]
+            h id=-31255 class=Button                       text='' [autoradio, checked=0]
+            h id=-31254 class=wxWindowNR                   text='panel'
+              h id=-31253 class=wxWindowNR                   text='panel'
+                h id=-31252 class=Button                       text='Team 1' [groupbox]
+                h id=-31251 class=Static                       text='Line 1'
+                h id=-31250 class=Edit                         text=''
+                h id=-31249 class=Static                       text='Line 2'
+                h id=-31248 class=Edit                         text=''
+                h id=-31247 class=Static                       text='Line 3'
+                h id=-31246 class=Edit                         text=''
+                h id=-31245 class=Button                       text='Team 2' [groupbox]
+                h id=-31244 class=Static                       text='Line 1'
+                h id=-31243 class=Edit                         text=''
+                h id=-31242 class=Static                       text='Line 2'
+                h id=-31241 class=Edit                         text=''
+                h id=-31240 class=Static                       text='Line 3'
+                h id=-31239 class=Edit                         text=''
+                h id=-31238 class=Button                       text='Team 3' [groupbox]
+                h id=-31237 class=Static                       text='Line 1'
+                h id=-31236 class=Edit                         text=''
+                h id=-31235 class=Static                       text='Line 2'
+                h id=-31234 class=Edit                         text=''
+                h id=-31233 class=Static                       text='Line 3'
+                h id=-31232 class=Edit                         text=''
+                h id=-31231 class=Button                       text='Team 4' [groupbox]
+                h id=-31230 class=Static                       text='Line 1'
+                h id=-31229 class=Edit                         text=''
+                h id=-31228 class=Static                       text='Line 2'
+                h id=-31227 class=Edit                         text=''
+                h id=-31226 class=Static                       text='Line 3'
+                h id=-31225 class=Edit                         text=''
+                h id=-31224 class=Button                       text='Team 5' [groupbox]
+                h id=-31223 class=Static                       text='Line 1'
+                h id=-31222 class=Edit                         text=''
+                h id=-31221 class=Static                       text='Line 2'
+                h id=-31220 class=Edit                         text=''
+                h id=-31219 class=Static                       text='Line 3'
+                h id=-31218 class=Edit                         text=''
+                h id=-31217 class=Button                       text='Team 6' [groupbox]
+                h id=-31216 class=Static                       text='Line 1'
+                h id=-31215 class=Edit                         text=''
+                h id=-31214 class=Static                       text='Line 2'
+                h id=-31213 class=Edit                         text=''
+                h id=-31212 class=Static                       text='Line 3'
+                h id=-31211 class=Edit                         text=''
+                h id=-31210 class=Button                       text='Team 7' [groupbox]
+                h id=-31209 class=Static                       text='Line 1'
+                h id=-31208 class=Edit                         text=''
+                h id=-31207 class=Static                       text='Line 2'
+                h id=-31206 class=Edit                         text=''
+                h id=-31205 class=Static                       text='Line 3'
+                h id=-31204 class=Edit                         text=''
+                h id=-31203 class=Button                       text='Team 8' [groupbox]
+                h id=-31202 class=Static                       text='Line 1'
+                h id=-31201 class=Edit                         text=''
+                h id=-31200 class=Static                       text='Line 2'
+                h id=-31199 class=Edit                         text=''
+                h id=-31198 class=Static                       text='Line 3'
+                h id=-31197 class=Edit                         text=''
+                h id=-31196 class=Button                       text='Team 9' [groupbox]
+                h id=-31195 class=Static                       text='Line 1'
+                h id=-31194 class=Edit                         text=''
+                h id=-31193 class=Static                       text='Line 2'
+                h id=-31192 class=Edit                         text=''
+                h id=-31191 class=Static                       text='Line 3'
+                h id=-31190 class=Edit                         text=''
+                h id=-31189 class=Button                       text='Team 10' [groupbox]
+                h id=-31188 class=Static                       text='Line 1'
+                h id=-31187 class=Edit                         text=''
+                h id=-31186 class=Static                       text='Line 2'
+                h id=-31185 class=Edit                         text=''
+                h id=-31184 class=Static                       text='Line 3'
+                h id=-31183 class=Edit                         text=''
+        h id=-31182 class=Button                       text='Save' [push]
+        h id=-31181 class=Button                       text='Revert' [push]
+  h id=-31180 class=wxWindowNR                   text=''
+====================================================================================================
+WINDOW 'Audience Display'  (VISIBLE)  class=wxWindowNR  pid=45280  exe=TM.exe
+  1 child controls
+  V id=-31979 class=wxWindowNR                   text='panel'

@@ -1,0 +1,2 @@
+# The app uses only the Python standard library (3.9+).
+# Building the Windows .exe also needs:  pip install pyinstaller==6.10.0

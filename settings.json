@@ -1,0 +1,82 @@
+{
+  "obs": {
+    "host": "localhost",
+    "port": 4455,
+    "password": "",
+    "target": "program"
+  },
+  "match_by": "name",
+  "watch_field_sets": [],
+  "fields": [
+    {
+      "field_set_id": "1",
+      "field_set": "Match Field Set #1",
+      "field_id": "1",
+      "field": "Main Field",
+      "scene": "Field 0",
+      "enabled": true
+    },
+    {
+      "field_set_id": "1",
+      "field_set": "Match Field Set #1",
+      "field_id": "2",
+      "field": "Field B",
+      "scene": "Field 1",
+      "enabled": true
+    },
+    {
+      "field_set_id": "2",
+      "field_set": "Match Field Set #2",
+      "field_id": "3",
+      "field": "Field C",
+      "scene": "Field 2",
+      "enabled": true
+    },
+    {
+      "field_set_id": "2",
+      "field_set": "Match Field Set #2",
+      "field_id": "4",
+      "field": "Field D",
+      "scene": "",
+      "enabled": true
+    },
+    {
+      "field_set_id": "3",
+      "field_set": "Skills Field Set #1",
+      "field_id": "5",
+      "field": "SC Field #1",
+      "scene": "",
+      "enabled": true
+    },
+    {
+      "field_set_id": "4",
+      "field_set": "Skills Field Set #2",
+      "field_id": "6",
+      "field": "SC Field #2",
+      "scene": "",
+      "enabled": true
+    }
+  ],
+  "display_modes": {
+    "None": "",
+    "Logo": "",
+    "Up Next": "",
+    "In-Match": "",
+    "Saved Match Results": "",
+    "Schedule": "",
+    "Rankings": "",
+    "Skills Rankings": "",
+    "Alliance Selection": "",
+    "Elim Bracket": "",
+    "Award Slides": "",
+    "Inspection": ""
+  },
+  "switching": {
+    "on_queue": true,
+    "on_start": false,
+    "delay_s": 0.0,
+    "hold_s": 0.0,
+    "start_enabled": true,
+    "poll_ms": 250
+  }
+}
