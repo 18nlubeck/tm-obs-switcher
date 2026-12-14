@@ -81,15 +81,50 @@ class ReaderTests(unittest.TestCase):
         controls = fixture("dialog_open.txt")
         combo = next(c for c in controls if c.get("items") == ["Main Field", "Field B"])
         memory = {}
-        sets = tm_reader.keep_chosen_field(tm_reader.parse_field_sets(controls)[0], memory)
+        sets, _ = tm_reader.parse_field_sets(controls, memory=memory)
         self.assertEqual(sets[0]["field"], "Main Field")
         combo.update(sel=1, text="Field B", dropped=True)       # list open, "Field B" only highlighted
-        sets = tm_reader.keep_chosen_field(tm_reader.parse_field_sets(controls)[0], memory)
+        sets, _ = tm_reader.parse_field_sets(controls, memory=memory)
         self.assertTrue(sets[0]["choosing"])
         self.assertEqual((sets[0]["field"], sets[0]["field_id"]), ("Main Field", 1))
         combo.update(dropped=False)                             # "Field B" picked, list closed
-        sets = tm_reader.keep_chosen_field(tm_reader.parse_field_sets(controls)[0], memory)
+        sets, _ = tm_reader.parse_field_sets(controls, memory=memory)
         self.assertEqual((sets[0]["field"], sets[0]["field_id"]), ("Field B", 2))
+
+    @staticmethod
+    def three_tm_programs():
+        """The same TM windows as seen in three TM programs on one computer (different processes)."""
+        base = fixture("dialog_closed.txt")
+        out = []
+        for n, pid in enumerate((100, 200, 300)):
+            for c in base:
+                c = dict(c, hwnd=c["hwnd"] + 10_000 * n, pid=pid)
+                if c["parent"]:
+                    c["parent"] += 10_000 * n
+                out.append(c)
+        return out
+
+    def test_copies_from_several_tm_programs_are_merged(self):
+        controls = self.three_tm_programs()
+        memory = {}
+        sets, _ = tm_reader.parse_field_sets(controls, memory=memory, now=1.0)
+        self.assertEqual([s["name"] for s in sets],
+                         ["Match Field Set #1", "Match Field Set #2", "Skills Field Set #1", "Skills Field Set #2"])
+        self.assertEqual([s["field_ids"] for s in sets], [[1, 2], [3, 4], [5], [6]])     # not 1..18
+        self.assertEqual(sets[0]["copies"], 3)
+        # The copy in the second program changes (it got the news first): follow that one.
+        combo = next(c for c in controls if c.get("items") == ["Main Field", "Field B"] and c["pid"] == 200)
+        combo.update(sel=1, text="Field B")
+        sets, _ = tm_reader.parse_field_sets(controls, memory=memory, now=2.0)
+        self.assertEqual((sets[0]["field"], sets[0]["field_id"], sets[0]["pid"]), ("Field B", 2, 200))
+
+    def test_open_window_copy_wins(self):
+        controls = fixture("dialog_open.txt") + [dict(c, hwnd=c["hwnd"] + 10_000, pid=9,
+                                                    parent=c["parent"] + 10_000 if c["parent"] else 0)
+                                               for c in fixture("dialog_closed.txt")]
+        sets, _ = tm_reader.parse_field_sets(controls)
+        self.assertTrue(sets[0]["visible"])
+        self.assertEqual(len(sets), 4)
 
     def test_demo_reader_shape(self):
         sets = tm_reader.DemoReader().read()

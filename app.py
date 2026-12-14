@@ -227,7 +227,7 @@ class Runtime:
             sets = []
             for fs in self.field_sets:
                 item = {k: fs.get(k) for k in ("field_set_id", "name", "visible", "match", "saved_match", "timer",
-                                               "field", "field_id", "fields", "field_ids", "display_mode", "running", "choosing")}
+                                               "field", "field_id", "fields", "field_ids", "display_mode", "running", "choosing", "copies")}
                 item["scene"] = core.scene_for_field(self.settings, fs)
                 item["watched"] = self.switcher.watched(fs)
                 sets.append(item)

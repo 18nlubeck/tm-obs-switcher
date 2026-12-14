@@ -103,6 +103,9 @@ it out of shared folders and Git (it is in `.gitignore`).
   - that a field set whose window has never been opened updates (its field shows "none selected" until it does);
   - that **Switch when a match starts** (End Early becoming active) fires at the right moment;
   - multiple divisions.
+- If several TM programs run on the TM computer (extra TM windows or clients), each keeps its own copy of every
+  field set. The app shows each field set once (with "(3 copies)" in Live) and follows the copy whose window is
+  open, or else the copy that changed most recently.
 - Windows only for reading TM (TM itself is Windows-only here). Run with `--demo` to try the app anywhere.
 - One OBS per app. For one stream per field set, run one copy per OBS with **Follow** set accordingly.
 

@@ -286,7 +286,7 @@ function renderLive(st) {
     const scene = f.scene ? esc(f.scene) : (f.field ? '<span class="warn">no scene set</span>' : '');
     const running = f.running ? ' <span class="pill ok">running</span>' : '';
     return `<tr class="${f.running ? 'live-active' : ''}${f.watched ? '' : ' dim'}"><td><input type="checkbox" data-watch="${esc(f.name)}"${f.watched ? ' checked' : ''}></td>` +
-      `<td>${f.field_set_id}</td><td>${esc(f.name)}${f.visible ? ' <span class="pill">window open</span>' : ''}</td><td>${esc(f.match) || '<span class="gray">-</span>'}</td>` +
+      `<td>${f.field_set_id}</td><td>${esc(f.name)}${f.visible ? ' <span class="pill">window open</span>' : ''}${f.copies > 1 ? ` <span class="gray" title="Open in ${f.copies} TM programs on this computer; following the copy that changed most recently">(${f.copies} copies)</span>` : ''}</td><td>${esc(f.match) || '<span class="gray">-</span>'}</td>` +
       `<td>${fieldTxt}${choosing}</td><td>${esc(f.timer)}${running}</td><td>${esc(f.display_mode || '')}</td><td>${scene}</td>` +
       `<td>${f.scene ? `<button class="small" data-go="${esc(f.scene)}" data-why="${esc(f.name)}">Switch now</button>` : ''}</td></tr>`;
   }).join('') || '<tr><td colspan="9" class="gray">No field sets yet.</td></tr>';

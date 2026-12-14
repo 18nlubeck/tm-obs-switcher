@@ -45,9 +45,11 @@ def _order_names(controls):
     return None
 
 
-def parse_field_sets(controls, order_names=None):
-    """controls: dicts with hwnd, parent, cls, text, kind, checked, items, sel, enabled, cid (in window order).
-    Returns (field_sets, order_names). Each field set is a dict, sorted by Field Set ID."""
+def parse_panels(controls, order_names=None):
+    """controls: dicts with hwnd, parent, cls, text, kind, checked, items, sel, enabled, cid, pid (in window order).
+    Returns (instances, order_names): one entry per field set panel found, named but not numbered.
+    Every TM program running on this computer (each TM window, Field Set Control client, ...) keeps its own
+    copy of every field set panel, so the same field set can appear several times; combine() merges them."""
     by_hwnd = {c["hwnd"]: c for c in controls}
     if order_names is None:
         order_names = _order_names(controls)
@@ -58,7 +60,7 @@ def parse_field_sets(controls, order_names=None):
             if c["parent"] in by_hwnd and c["parent"] not in panels:
                 panels.append(c["parent"])
 
-    sets = []
+    found = []
     for p in panels:
         panel = by_hwnd[p]
         kids = [c for c in controls if c["parent"] == p]
@@ -77,8 +79,9 @@ def parse_field_sets(controls, order_names=None):
         field = items[sel] if combo and sel is not None and 0 <= sel < len(items) else None
         if combo and field is None and combo["text"] in items:      # fall back to the box's own text
             field = combo["text"]
-        sets.append({
-            "panel": p, "cid": panel.get("cid", 0), "name": title if open_dialog else None,
+        found.append({
+            "panel": p, "pid": panel.get("pid", 0), "cid": panel.get("cid", 0),
+            "name": title if open_dialog else None,
             "dialog_open": open_dialog, "visible": bool(panel.get("visible", True)) and open_dialog,
             "match": (match or {}).get("text", ""), "saved_match": (saved or {}).get("text", ""),
             "timer": (timer or {}).get("text", ""), "fields": items, "field": field,
@@ -86,13 +89,51 @@ def parse_field_sets(controls, order_names=None):
             "running": None if end_early is None or end_early.get("enabled") is None else bool(end_early["enabled"]),
         })
 
-    # Name the panels whose dialog is closed, and number everything in TM's field set order.
-    sets.sort(key=lambda s: s["cid"])                     # TM creates the panels in field set order
-    named = {s["name"] for s in sets if s["name"]}
-    spare = [n for n in (order_names or []) if n not in named]
-    for s in sets:
-        if not s["name"]:
-            s["name"] = spare.pop(0) if spare else "Field set ({})".format(", ".join(s["fields"]) or "no fields")
+    # Name panels whose dialog is closed, separately for each TM program (each has its own creation order).
+    for pid in sorted({f["pid"] for f in found}):
+        group = sorted((f for f in found if f["pid"] == pid), key=lambda f: f["cid"])
+        named = {f["name"] for f in group if f["name"]}
+        spare = [n for n in (order_names or []) if n not in named]
+        for f in group:
+            if not f["name"]:
+                f["name"] = spare.pop(0) if spare else "Field set ({})".format(", ".join(f["fields"]) or "no fields")
+    return found, order_names
+
+
+def combine(instances, order_names, memory=None, now=0.0):
+    """One entry per field set, sorted and numbered (Field Set IDs, Field IDs).
+
+    When the same field set appears in several TM programs, use the copy whose window is open, otherwise
+    the copy that changed most recently (that one has the latest news from the TM server), otherwise one
+    that has a field selected. `memory` (a dict kept between reads) remembers when each copy last changed
+    and the last field actually chosen while someone has the Field list open."""
+    memory = {} if memory is None else memory
+    seen = memory.setdefault("panels", {})
+    for f in instances:
+        m = seen.setdefault(f["panel"], {"sig": None, "changed": -1.0, "chosen": f["field"]})
+        if f["choosing"]:
+            f["field"] = m["chosen"]           # list open: it reports the highlighted item, not a choice
+        else:
+            m["chosen"] = f["field"]
+        sig = (f["field"], f["match"], f["timer"], f["display_mode"], f["running"])
+        if m["sig"] is not None and sig != m["sig"]:
+            m["changed"] = now
+        m["sig"] = sig
+        f["last_change"] = m["changed"]
+    live = {f["panel"] for f in instances}
+    for gone in [k for k in seen if k not in live]:
+        del seen[gone]
+
+    best = {}
+    for f in instances:
+        rank = (f["visible"], f["last_change"], f["field"] is not None, -f["pid"], -f["cid"])
+        key = f["name"]
+        if key not in best or rank > best[key][0]:
+            best[key] = (rank, f)
+        f["copies"] = sum(1 for g in instances if g["name"] == key)
+    sets = [b[1] for b in best.values()]
+
+    sets.sort(key=lambda s: s["cid"])
     if order_names:
         rank = {n: i for i, n in enumerate(order_names)}
         sets.sort(key=lambda s: (rank.get(s["name"], 10_000), s["cid"]))
@@ -102,7 +143,13 @@ def parse_field_sets(controls, order_names=None):
         s["field_ids"] = list(range(next_field_id, next_field_id + len(s["fields"])))
         next_field_id += len(s["fields"])
         s["field_id"] = s["field_ids"][s["fields"].index(s["field"])] if s["field"] in s["fields"] else None
-    return sets, order_names
+    return sets
+
+
+def parse_field_sets(controls, order_names=None, memory=None, now=0.0):
+    """parse_panels() + combine(): returns (field_sets, order_names)."""
+    instances, order_names = parse_panels(controls, order_names)
+    return combine(instances, order_names, memory, now), order_names
 
 
 def parse_inspector_text(text):
@@ -177,7 +224,7 @@ class WindowsReader:
         k.QueryFullProcessImageNameW.argtypes = [w.HANDLE, w.DWORD, w.LPWSTR, ctypes.POINTER(w.DWORD)]
         k.CloseHandle.argtypes = [w.HANDLE]
         self.panels = []
-        self.chosen = {}
+        self.memory = {}
         self.order_names = None
         self.last_scan = 0.0
         self._exe_cache = {}
@@ -200,6 +247,11 @@ class WindowsReader:
         buf = self.ct.create_unicode_buffer(256)
         self.user32.GetClassNameW(hwnd, buf, 256)
         return buf.value
+
+    def _pid(self, hwnd):
+        pid = self.wt.DWORD(0)
+        self.user32.GetWindowThreadProcessId(hwnd, self.ct.byref(pid))
+        return pid.value
 
     def _exe(self, hwnd):
         pid = self.wt.DWORD(0)
@@ -228,9 +280,9 @@ class WindowsReader:
             self.user32.EnumChildWindows(parent, cb, 0)
         return found
 
-    def _control(self, hwnd, parent, with_text=True):
+    def _control(self, hwnd, parent, with_text=True, pid=0):
         cls = self._cls(hwnd)
-        c = {"hwnd": hwnd, "parent": parent, "cls": cls, "text": self._text(hwnd) if with_text else "",
+        c = {"hwnd": hwnd, "parent": parent, "cls": cls, "text": self._text(hwnd) if with_text else "", "pid": pid,
              "visible": bool(self.user32.IsWindowVisible(hwnd)), "cid": self.user32.GetDlgCtrlID(hwnd),
              "enabled": bool(self.user32.IsWindowEnabled(hwnd))}
         if cls == "Button":
@@ -256,10 +308,8 @@ class WindowsReader:
 
     def _children(self, top):
         """Controls under `top` with their real parents, in window order."""
-        out = []
-        for h in self._enum(top):
-            out.append(self._control(h, self.user32.GetParent(h)))
-        return out
+        pid = self._pid(top)
+        return [self._control(h, self.user32.GetParent(h), pid=pid) for h in self._enum(top)]
 
     def _tm_tops(self):
         return [h for h in self._enum() if self._exe(h).lower().endswith("\\tm.exe")]
@@ -271,11 +321,11 @@ class WindowsReader:
             controls.append({"hwnd": top, "parent": 0, "cls": "top", "text": self._text(top),
                              "visible": bool(self.user32.IsWindowVisible(top)), "cid": 0})
             controls.extend(self._children(top))
-        sets, order = parse_field_sets(controls)
-        self.panels = [s["panel"] for s in sets]
+        instances, order = parse_panels(controls)
+        self.panels = [f["panel"] for f in instances]            # every copy, so a copy can take over
         self.order_names = order
         self.last_scan = time.monotonic()
-        return keep_chosen_field(sets, self.chosen)
+        return combine(instances, order, self.memory, self.last_scan)
 
     def read(self):
         """Current state of every field set. Fast path re-reads only the field set panels."""
@@ -285,26 +335,14 @@ class WindowsReader:
         controls = []
         for p in self.panels:
             parent = self.user32.GetParent(p)
+            pid = self._pid(p)
             is_top = parent and self.user32.GetAncestor(parent, 2) == parent      # GA_ROOT: a top-level window
             controls.append({"hwnd": parent, "parent": 0 if is_top else -1, "cls": "top",
-                             "text": self._text(parent), "cid": 0})
-            controls.append(self._control(p, parent, with_text=False))
-            controls.extend(self._control(h, p) for h in self._enum(p) if self.user32.GetParent(h) == p)
-        sets, _ = parse_field_sets(controls, self.order_names)
-        return keep_chosen_field(sets, self.chosen)
-
-
-def keep_chosen_field(sets, memory):
-    """While someone has a field set's Field list open on this computer, the list reports whichever item is
-    highlighted, before anything is picked. Keep showing the last field that was actually chosen.
-    `memory` (a dict kept between reads) remembers that field per field set."""
-    for s in sets:
-        key = s["name"]
-        if s.get("choosing") and key in memory:
-            s["field"], s["field_id"] = memory[key]
-        elif not s.get("choosing"):
-            memory[key] = (s["field"], s["field_id"])
-    return sets
+                             "text": self._text(parent), "cid": 0, "pid": pid})
+            controls.append(self._control(p, parent, with_text=False, pid=pid))
+            controls.extend(self._control(h, p, pid=pid) for h in self._enum(p) if self.user32.GetParent(h) == p)
+        instances, _ = parse_panels(controls, self.order_names)
+        return combine(instances, self.order_names, self.memory, time.monotonic())
 
 
 class DemoReader:
@@ -328,7 +366,7 @@ class DemoReader:
             sets.append({"panel": i + 1, "cid": i, "name": name, "dialog_open": False, "visible": False,
                          "match": f"Q{k + 1}", "saved_match": "", "timer": "1:45" if active and running else "0:15",
                          "fields": fields, "field": field, "display_mode": mode,
-                         "running": active and running, "field_set_id": i + 1,
+                         "running": active and running, "field_set_id": i + 1, "copies": 1, "choosing": False,
                          "field_ids": [2 * i + 1, 2 * i + 2], "field_id": 2 * i + 1 + fields.index(field)})
         return sets
 

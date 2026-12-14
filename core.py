@@ -7,7 +7,7 @@ import os
 import sys
 import time
 
-__version__ = "0.1.1"
+__version__ = "0.1.2"
 
 FIELD_SCENE = "@field"          # display-mode value meaning "the scene of the field this field set is on"
 DISPLAY_MODES = ["None", "Logo", "Up Next", "In-Match", "Saved Match Results", "Schedule", "Rankings",
